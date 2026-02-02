@@ -80,24 +80,24 @@ export const loading = (message: string, options?: ExternalToast) => {
 };
 
 // Promise toast for handling async operations
-export const promise = <T>(
-  promise: Promise<T>,
-  messages: {
-    loading: string;
-    success: string | ((result: T) => string);
-    error: string | ((error: any) => string);
-  },
-  options?: ExternalToast
-) => {
-  return sonnerToast.promise(promise, {
-    loading: messages.loading,
-    success: messages.success,
-    error: messages.error,
-  }, {
-    ...defaultOptions,
-    ...options,
-  });
-};
+// export const promise = <T>(
+//   promise: Promise<T>,
+//   messages: {
+//     loading: string;
+//     success: string | ((result: T) => string);
+//     error: string | ((error: any) => string);
+//   },
+//   options?: ExternalToast
+// ) => {
+//   return sonnerToast.promise(promise, {
+//     loading: messages.loading,
+//     success: messages.success,
+//     error: messages.error,
+//   }, {
+//     ...defaultOptions,
+//     ...options,
+//   });
+// };
 
 // Configuration error toast (persistent until dismissed)
 export const configError = (message: string, description?: string, action?: { label: string; onClick: () => void }) => {
@@ -140,7 +140,7 @@ export default {
   warning,
   info,
   loading,
-  promise,
+  // promise,
   configError,
   userRejected,
   toast: sonnerToast,

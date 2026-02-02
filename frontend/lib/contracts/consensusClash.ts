@@ -1,0 +1,2 @@
+export const CONSENSUS_CLASH_ADDRESS =
+  "0xe8e721f8a66197861d1caf3ebb90b7f62efc9dc34f33dc405e281bba3f52d002";
